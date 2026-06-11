@@ -1,20 +1,24 @@
-# Hi, I'm Rema Saadi 👋
+# Hi, I'm Rema Saadi
 
-🎓 Computer Science Student at the Open University (Expected Graduation: 2027)
+B.Sc. Computer Science Student at The Open University of Israel (Expected Graduation: 2027)
 
-💻 Passionate about Software Development, Cybersecurity, Machine Learning, and Problem Solving.
+Passionate about Software Development, Software Engineering, Cybersecurity, Machine Learning, and Problem Solving.
 
-## 🚀 About Me
+## About Me
 
-* 🎓 B.Sc. Computer Science Student
-* 💡 Interested in Software Engineering, Verification Engineering, QA Automation, and Cybersecurity
-* 🌱 Currently learning Linux, Git, Cloud Technologies, and Advanced Software Development
-* 🔍 Looking for internship and junior opportunities in the high-tech industry
-* 📚 Strong background in Algorithms, Data Structures, Operating Systems, and Programming
+Computer Science student with a strong academic background and hands-on experience in software development, cybersecurity, and secure systems design.
 
-## 🛠️ Technologies & Tools
+Interested in Software Engineering, Verification Engineering, QA Automation, Backend Development, and Cybersecurity.
 
-**Languages**
+Currently expanding my knowledge in Linux, Git, Cloud Technologies, Software Architecture, and Advanced Software Development.
+
+Strong analytical and problem-solving skills with the ability to learn new technologies quickly and work effectively in team environments.
+
+Seeking internship and junior opportunities in the high-tech industry.
+
+## Technologies & Tools
+
+### Programming Languages
 
 * Python
 * Java
@@ -22,36 +26,65 @@
 * C
 * C#
 
-**Technologies**
+### Databases
 
+* SQLite
 * SQL
-* HTML
+
+### Technologies
+
+* Flask
+* Object-Oriented Programming (OOP)
+* Client-Server Architecture
+* Cryptography
 * Machine Learning
 * Cybersecurity
 
-**Tools**
+### Tools
 
 * Linux
 * Git
 * GitHub
 * Visual Studio
+* PyCharm
 * Metasploit
 
-## 📌 Featured Projects
+## Featured Projects
 
-### 👗 Yafa Style Boutique
+### Yafa Style Boutique Management System
 
-Clothing store management system developed using Python and SQLite.
+A web-based boutique management system developed using Python, Flask, and SQLite.
 
-🔗 https://github.com/remasaadi/Boutiq-client-management
+Key features:
 
-### 🔐 Encrypted Messaging & File Transfer System
+* Customer management
+* Loyalty points system
+* Employee management
+* User authentication and authorization
+* Transaction tracking and reporting
+* Database-driven architecture
 
-Secure client-server messaging platform using RSA and AES encryption.
+Repository:
+https://github.com/remasaadi/yafa-style
 
-🔗 https://github.com/remasaadi/encrypted-messaging-and-file-transfer-system
+### Encrypted Messaging and File Transfer System
 
-## 📈 Academic Highlights
+A secure client-server messaging and file transfer platform developed using C++ and Python.
+
+Key features:
+
+* RSA encryption
+* AES encryption
+* Secure key management
+* User authentication
+* Encrypted file transfer
+* Client-server communication
+* SQLite database integration
+
+Repository:
+https://github.com/remasaadi/encrypted-messaging-and-file-transfer-system
+
+## Academic Highlights
 
 * Data Structures – 89
 * Algorithms – 89
@@ -59,16 +92,30 @@ Secure client-server messaging platform using RSA and AES encryption.
 * Systems Programming Laboratory – 93
 * Computer Organization – 92
 
-## 🌍 Languages
+## Areas of Interest
+
+* Software Engineering
+* Backend Development
+* Verification Engineering
+* QA Automation
+* Cybersecurity
+* Machine Learning
+* Secure Systems Design
+
+## Languages
 
 * Arabic (Native)
 * Hebrew (Fluent)
 * English (Professional Proficiency)
 
-## 📫 Connect With Me
+## Career Objective
+
+Seeking Software Engineering, Verification Engineering, QA Automation, Backend Development, or Cybersecurity internship opportunities where I can apply my programming, analytical, and problem-solving skills while continuing to grow as a software engineer.
+
+## Connect With Me
 
 LinkedIn:
-linkedin.com/in/rema-saadi
+https://linkedin.com/in/rema-saadi
 
 Email:
 [saadi.rema@gmail.com](mailto:saadi.rema@gmail.com)
